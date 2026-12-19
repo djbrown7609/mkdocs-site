@@ -36,6 +36,34 @@ Microsoft Access, SQL, Oracle, Amazon RDS
 
 ## Experience
 
+### ADP
+**Content Writer | AI Architect**  
+*Present*
+
+- Serve as the team's sole AI architect, designing and
+  deploying AI-powered documentation solutions.
+
+- Reduced manual documentation work by **30%** through
+  AI agents and automation.
+
+- Scaled AI documentation solutions from supporting
+  one product to adoption across all products.
+
+- Architected and deployed AI writing and auditing
+  agents using Claude, Kiro, Copilot, MCP servers,
+  and IXIA APIs.
+
+- Developed auditing agents that compare existing
+  documentation against current product interfaces
+  to identify discrepancies.
+
+- Created Python and PowerShell automation tools
+  for style guide compliance, inclusive terminology,
+  and reusable content management.
+
+- Developed automation specifically for junior
+  technical writers to simplify repetitive tasks.
+
 ### **Amazon Web Services — Senior Technical Writer**  
 *Red Bank NJ — November 2018 — October 2025*
 
