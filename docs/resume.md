@@ -9,9 +9,9 @@
 ### **Documentation Tools**
 Oxygen, AuthorIt, Confluence, Adobe Suite, GitHub, Git,  RoboDemo, RoboHelp, FrameMaker, Microsoft Visio, Microsoft Publisher, Microsoft Office, SnagIt
 
-### **Prompt Engineering**
-Automated documentation using Amazon Q CLI   
-
+### **AI**
+Amazon Q, Kiro, Claude, Copliot, ChatGPT
+Developed agents and skills to help writers
 ### **Documentation Expertise**
 DITA, Content strategy, SEO optimization, Reusable templates and structured writing
 
