@@ -1,8 +1,13 @@
 #<div>
 
 # Deborah Brown
+AI Architect | Developer Documentation Leader | Software Engineer
 
-I’m a senior technical writer and Certified Scrum Master with 20+ years of experience in technical documentation, software engineering, and systems design. I have expertise in creating user-focused content strategies, leading documentation teams, and delivering high-quality technical solutions. I bridge technical complexity with accessible communication to drive adoption and customer success. I approach documentation the same way I approach development: hands-on, iterative, and grounded in real testing.
+I'm a software engineer and technical documentation leader with 20+ years of experience designing technical solutions, developing developer documentation, and improving the user experience.
+
+I architect and deploy AI-powered documentation solutions using Claude, Kiro, Copilot, Python, and MCP servers. My agents and automation tools have reduced manual documentation work by 30% and expanded from supporting one product to all products.
+
+Previously, I specialized in developer documentation, API references, cloud infrastructure, and information architecture. I combine hands-on engineering experience with a passion for making complex technologies accessible to developers and users.
 
 I enjoy transforming complex data into clear, actionable insights that serve a wide range of stakeholders. My background in development and testing allows me to collaborate effectively across engineering, product, and business teams. I am highly detail oriented and take the time to deeply understand the systems I support.
 My commitment to accuracy drives me to rigorously validate my analyses, document my methodology, and consistently deliver high quality work on or ahead of schedule. 
